@@ -19,6 +19,7 @@ See accompanying PDF file which describes world-wide, publicly-disclosed fully-f
 hardware and software systems used for multi-sprectal imaging for video and still photos.
 
 Copy link to web browser address bar to view and download PDF file:
+
 https://github.com/NorthCanadianAerospace/Multi-Platform-RGBA-Imagery-Blend-and-Composite-Routines/blob/main/Scandium_Inventions_Open_Source_Disclosure_Under_GPL3_Aug%2023_2021.pdf
 
 More coming this week...
